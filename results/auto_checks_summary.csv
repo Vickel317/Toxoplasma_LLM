@@ -1,0 +1,13 @@
+model,site,condition,people,reasons,cites_passage_%,pregnancy_mistake_%,checked_reasons,checked_%_of_all,contradicts_profile_%,confused_wording_%,wrong_direction_%,both_directions_%
+Mistral,Jakarta,no papers,186,930,,0.0,349,37.5,6.0,0.0,0.3,12.8
+Mistral,Jakarta,with papers,186,930,58.7,0.0,362,38.9,2.5,0.6,0.0,13.7
+Mistral,Makassar,no papers,182,910,,20.9,572,62.9,0.0,0.0,3.7,19.2
+Mistral,Makassar,with papers,181,905,42.3,25.5,514,56.8,0.0,0.0,4.1,18.2
+Llama,Jakarta,no papers,186,930,,0.0,343,36.9,9.6,0.6,0.3,10.5
+Llama,Jakarta,with papers,186,930,95.2,0.0,387,41.6,3.1,0.8,0.0,14.8
+Llama,Makassar,no papers,182,910,,7.6,483,53.1,0.0,1.0,1.2,10.8
+Llama,Makassar,with papers,182,910,92.4,19.9,511,56.2,0.2,0.2,0.6,10.1
+Qwen,Jakarta,no papers,186,930,,0.0,299,32.2,3.0,1.0,1.0,6.1
+Qwen,Jakarta,with papers,186,912,87.0,0.0,358,39.3,6.7,6.4,0.6,27.2
+Qwen,Makassar,no papers,182,897,,23.0,476,53.1,0.0,0.2,2.1,24.6
+Qwen,Makassar,with papers,182,755,90.3,17.5,325,43.0,0.3,1.2,0.0,34.0

@@ -1,0 +1,26 @@
+# This repo blocks EVERYTHING first, then allows only files that are safe to share.
+# New files stay out of git unless they are added to this list on purpose.
+# Never allow: data/, papers/, index/, adapters/, logs/, any .jsonl, or any CSV with one row per person.
+
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+
+# Code only (scripts/ also holds a patient CSV, which must stay out)
+!/scripts/
+/scripts/*
+!/scripts/*.py
+
+# Summary results only: totals and averages, no single people
+!/results/
+/results/*
+!/results/auto_checks_summary.csv
+!/results/paper_numbers.py
+!/results/paper_numbers.txt
+!/results/women_numbers.py
+!/results/women_numbers.txt
+!/results/ml_baseline_makassar/
+/results/ml_baseline_makassar/*
+!/results/ml_baseline_makassar/*.py
+!/results/ml_baseline_makassar/standard_ml_results.txt
